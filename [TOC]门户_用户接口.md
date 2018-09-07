@@ -1,1 +1,1 @@
-this is new page
+[TOC]this is new page
